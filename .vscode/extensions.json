@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "editorconfig.editorconfig",
+    "TypeScriptTeam.native-preview",
+    "oxc.oxc-vscode"
+  ]
+}
