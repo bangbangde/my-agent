@@ -1,0 +1,17 @@
+{
+  "version": 1.1,
+  "atDirectives": [
+    {
+      "name": "@custom-variant",
+      "description": "Tailwind CSS: define a custom variant."
+    },
+    {
+      "name": "@theme",
+      "description": "Tailwind CSS: define theme variables."
+    },
+    {
+      "name": "@apply",
+      "description": "Tailwind CSS: inline existing utility classes."
+    }
+  ]
+}

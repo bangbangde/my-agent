@@ -9,5 +9,6 @@
   "prettier.requireConfig": true,
   "[javascript][javascriptreact][typescript][typescriptreact][json][jsonc][css][html][markdown][yaml]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
-  }
+  },
+  "css.customData": [".vscode/tailwind-css-data.json"]
 }
